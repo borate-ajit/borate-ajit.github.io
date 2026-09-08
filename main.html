@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Ajit Borate - FPGA Developer Portfolio. FPGA, Verilog, Zynq, DSP, Digital Communication and PCB Design.">
+
+    <title>Ajit Borate | FPGA Developer</title>
+
+    <style>
+
+        /* ================================
+           GLOBAL SETTINGS
+        ================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+
+        /* ================================
+           NAVIGATION BAR
+        ================================= */
+
+        nav {
+            width: 100%;
+            background-color: #111827;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #1f2937;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #e5e7eb;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+
+        /* ================================
+           HERO SECTION
+        ================================= */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero h2 {
+            font-size: 28px;
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .button {
+            text-decoration: none;
+            padding: 14px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary-button {
+            background-color: #38bdf8;
+            color: #020617;
+        }
+
+        .primary-button:hover {
+            background-color: #7dd3fc;
+        }
+
+        .secondary-button {
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+        }
+
+        .secondary-button:hover {
+            background-color: #38bdf8;
+            color: #020617;
+        }
+
+
+        /* ================================
+           GENERAL SECTION
+        ================================= */
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #38bdf8;
+        }
+
+
+        /* ================================
+           ABOUT SECTION
+        ================================= */
+
+        .about {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 18px;
+            color: #cbd5e1;
+        }
+
+
+        /* ================================
+           SKILLS SECTION
+        ================================= */
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background-color: #111827;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #1f2937;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .skill-card h3 {
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        .skill-card p {
+            color: #94a3b8;
+        }
+
+
+        /* ================================
+           PROJECTS SECTION
+        ================================= */
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: #111827;
+            border-radius: 10px;
+            padding: 25px;
+            border: 1px solid #1f2937;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .project-card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .project-card a {
+            text-decoration: none;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+
+        /* ================================
+           NOTES SECTION
+        ================================= */
+
+        .notes-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .note-item {
+            background-color: #111827;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #38bdf8;
+        }
+
+        .note-item h3 {
+            color: #e5e7eb;
+            margin-bottom: 8px;
+        }
+
+        .note-item p {
+            color: #94a3b8;
+        }
+
+
+        /* ================================
+           CONTACT SECTION
+        ================================= */
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+
+        /* ================================
+           FOOTER
+        ================================= */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #111827;
+            color: #94a3b8;
+            border-top: 1px solid #1f2937;
+        }
+
+
+        /* ================================
+           MOBILE RESPONSIVE
+        ================================= */
+
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero h2 {
+                font-size: 22px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================================
+         NAVIGATION
+    ================================= -->
+
+    <nav>
+
+        <div class="logo">
+            AJIT BORATE
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#notes">Notes</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- ================================
+         HOME / HERO SECTION
+    ================================= -->
+
+    <section class="hero" id="home">
+
+        <h1>
+            Hi, I'm <span>Ajit Borate</span>
+        </h1>
+
+        <h2>
+            FPGA & Digital Design Developer
+        </h2>
+
+        <p>
+
+            I work on FPGA development, RTL design, digital
+            communication systems, digital signal processing,
+            Zynq-based systems and high-speed PCB design.
+
+            This website documents my engineering projects,
+            experiments, technical notes and learning journey.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="button primary-button">
+                View Projects
+            </a>
+
+            <a href="#notes" class="button secondary-button">
+                Read Technical Notes
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         ABOUT
+    ================================= -->
+
+    <section id="about">
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <div class="about">
+
+            <p>
+
+                I am an FPGA developer interested in digital
+                hardware design, RTL development, FPGA-based
+                communication systems and embedded systems.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                My work includes Verilog design, Zynq-7000 FPGA,
+                DDR3 memory interfaces, digital modulation,
+                DSP algorithms, Ethernet interfaces and
+                high-speed PCB design.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         SKILLS
+    ================================= -->
+
+    <section id="skills">
+
+        <h2 class="section-title">
+            Technical Skills
+        </h2>
+
+
+        <div class="skills-container">
+
+
+            <div class="skill-card">
+
+                <h3>FPGA</h3>
+
+                <p>
+                    Xilinx Zynq-7000,
+                    Vivado,
+                    FPGA Architecture
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <h3>RTL Design</h3>
+
+                <p>
+                    Verilog,
+                    VHDL,
+                    FSM,
+                    Timing Design
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <h3>Digital Communication</h3>
+
+                <p>
+                    BPSK,
+                    QPSK,
+                    Modulation,
+                    Demodulation
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <h3>DSP</h3>
+
+                <p>
+                    FIR Filters,
+                    RRC Filters,
+                    DDS,
+                    Costas Loop
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <h3>Memory Interfaces</h3>
+
+                <p>
+                    DDR3,
+                    Memory Controller,
+                    MIG
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <h3>PCB Design</h3>
+
+                <p>
+                    High-Speed PCB,
+                    Differential Pairs,
+                    FPGA Layout
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         PROJECTS
+    ================================= -->
+
+    <section id="projects">
+
+        <h2 class="section-title">
+            Featured Projects
+        </h2>
+
+
+        <div class="projects-container">
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="project-card">
+
+                <h3>
+                    QPSK Modulator on FPGA
+                </h3>
+
+                <p>
+
+                    FPGA implementation of a QPSK modulation
+                    system using PRBS generation, symbol mapping,
+                    RRC filtering and DDS-based carrier generation.
+
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card">
+
+                <h3>
+                    Zynq-7000 DDR3 Interface
+                </h3>
+
+                <p>
+
+                    DDR3 SDRAM interface design using the
+                    XC7Z020 FPGA and MT41J256M8 DDR3 memory.
+
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card">
+
+                <h3>
+                    LDPC Encoder and Decoder
+                </h3>
+
+                <p>
+
+                    Implementation and analysis of an LDPC
+                    encoding and decoding system for
+                    digital communication applications.
+
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+
+
+            <!-- PROJECT 4 -->
+
+            <div class="project-card">
+
+                <h3>
+                    FPGA Ethernet Interface
+                </h3>
+
+                <p>
+
+                    Ethernet hardware interface design using
+                    Zynq FPGA and Gigabit Ethernet PHY.
+
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         TECHNICAL NOTES
+    ================================= -->
+
+    <section id="notes">
+
+        <h2 class="section-title">
+            Technical Notes
+        </h2>
+
+
+        <div class="notes-container">
+
+
+            <div class="note-item">
+
+                <h3>
+                    FPGA Development
+                </h3>
+
+                <p>
+                    Notes about FPGA architecture,
+                    synthesis, implementation and debugging.
+                </p>
+
+            </div>
+
+
+
+            <div class="note-item">
+
+                <h3>
+                    Verilog and RTL Design
+                </h3>
+
+                <p>
+                    RTL design techniques,
+                    finite state machines,
+                    timing and clock domain crossing.
+                </p>
+
+            </div>
+
+
+
+            <div class="note-item">
+
+                <h3>
+                    DDR3 Memory
+                </h3>
+
+                <p>
+                    DDR3 architecture,
+                    schematic design,
+                    PCB routing and Vivado MIG configuration.
+                </p>
+
+            </div>
+
+
+
+            <div class="note-item">
+
+                <h3>
+                    Digital Communication
+                </h3>
+
+                <p>
+                    BPSK, QPSK,
+                    pulse shaping,
+                    synchronization and modulation techniques.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         CONTACT
+    ================================= -->
+
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">
+            Contact
+        </h2>
+
+        <p>
+            Feel free to connect with me regarding FPGA,
+            digital design and engineering projects.
+        </p>
+
+
+        <div class="contact-links">
+
+            <!-- CHANGE THESE LINKS -->
+
+            <a href="https://github.com/YOUR-USERNAME"
+               target="_blank">
+
+                GitHub
+
+            </a>
+
+
+            <a href="https://www.linkedin.com/"
+               target="_blank">
+
+                LinkedIn
+
+            </a>
+
+
+            <a href="mailto:your-email@example.com">
+
+                Email
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Ajit Borate | FPGA Developer Portfolio
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
+```
